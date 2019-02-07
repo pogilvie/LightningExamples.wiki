@@ -10,3 +10,8 @@ sfdx force:config:set defaultusername=someone@somewhere.org
 ```` sh
 sfdx force:org:create -s -a some-alias 
 ````
+
+### Set the default Dev Org
+```` sh
+sfdx force:config:set defaultdevhubusername=me@myhub.org -g
+````
