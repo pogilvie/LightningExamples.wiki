@@ -4,3 +4,9 @@
 sfdx force:config:set defaultusername=someone@somewhere.org
 
 ````
+
+### Create a new scratch org and set it as the default
+
+```` sh
+sfdx force:org:create -s -a some-alias 
+````
