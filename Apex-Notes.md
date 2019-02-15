@@ -1,0 +1,1 @@
+### Find a RecordType Id without SOQL
