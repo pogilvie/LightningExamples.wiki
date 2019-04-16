@@ -1,5 +1,5 @@
 ### Enable List Type Custom Settings
-[Schema Settings](http://www.ogilvie.us.com/SchemaSettings.png)
+![Schema Settings](http://www.ogilvie.us.com/SchemaSettings.png)
 
 
 ### Open Questions
