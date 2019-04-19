@@ -14,4 +14,11 @@ sfdx force:org:create -s -a some-alias
 ### Set the default Dev Org
 ```` sh
 sfdx force:config:set defaultdevhubusername=me@myhub.org -g
+
+````
+
+### Winter 19 Bug
+````
+sfdx force:source:pull -u graphik
+ERROR running force:source:pull:  Metadata API received improper input. Please ensure file name and capitalization is correct. Load of metadata from db failed for metadata of type:AppMenu and file name:AppSwitcher.
 ````
