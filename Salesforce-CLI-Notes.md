@@ -23,3 +23,7 @@ sfdx force:source:pull -u graphik
 ERROR running force:source:pull:  Metadata API received improper input. Please ensure file name and capitalization is correct. Load of metadata from db failed for metadata of type:AppMenu and file name:AppSwitcher.
 ````
 Add this to .forceignore to workaround
+
+````
+AppSwitcher.appMenu
+````
