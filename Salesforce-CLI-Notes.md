@@ -29,6 +29,7 @@ AppSwitcher.appMenu
 ````
 
 ### Push Communities
+[stack exchange](https://salesforce.stackexchange.com/questions/241508/how-do-i-use-sfdx-tool-to-publish-a-community-page-on-a-scratch-org)
 ````
 {
   "orgName": "peter Company",
