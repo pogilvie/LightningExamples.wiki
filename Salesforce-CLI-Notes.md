@@ -27,3 +27,19 @@ Add this to .forceignore to workaround
 ````
 AppSwitcher.appMenu
 ````
+
+#### Push Communities
+````
+{
+  "orgName": "peter Company",
+  "edition": "Developer",
+  "features": ["Communities", "Sites"],
+  "settings": {
+    "orgPreferenceSettings": {
+      "s1DesktopEnabled": true,
+      "networksEnabled": true
+    }
+  }
+}
+
+````
