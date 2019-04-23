@@ -28,7 +28,7 @@ Add this to .forceignore to workaround
 AppSwitcher.appMenu
 ````
 
-#### Push Communities
+### Push Communities
 ````
 {
   "orgName": "peter Company",
