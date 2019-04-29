@@ -11,3 +11,11 @@ git push --set-upstream origin new_branch   # Push the new branch, set local bra
 ````
 git rm --cached [file]
 ````
+
+### Creating patch and diff files from a PR
+
+Append .diff or .patch to the PR url
+
+```
+https://www.github.com/raw/pogilvie/aproject/pull/102.diff
+```
