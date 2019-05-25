@@ -4,3 +4,9 @@
 `````
 
 In later version of vscode searching for terminal.integrated in setting takes you to the setting
+
+### hide some extensions form the file view (apex meta xml files)
+
+"files.exclude" : {
+        "**/*.cls-meta.xml" :true
+ }
