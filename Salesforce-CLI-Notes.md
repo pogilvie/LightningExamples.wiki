@@ -15,6 +15,18 @@ sfdx force:org:create -s -a some-alias
 ```` sh
 sfdx force:config:set defaultdevhubusername=me@myhub.org -g
 
+
+### moving a record type definition from one package to another
+When limits of what can be done with the API are hit.  Don't waste time trying to fix a broken scratch org. just a new one and push to that.
+```
+pogilvie: (master):~/Projects/phc-> make
+sfdx force:source:push -u phc
+PROJECT PATH                                                                ERROR
+──────────────────────────────────────────────────────────────────────────  ─────────────────────────────────────
+phc-base/objects/PersonAccount/recordTypes/Participant.recordType-meta.xml  Cannot delete record type through API
+ERROR running force:source:push:  Push failed.
+```
+
 ````
 
 ### Winter 19 Bug
