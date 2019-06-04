@@ -9,4 +9,6 @@ tput smam
 enables line wrapping.
 
 ### Strip newlines from a file
+````
 $ tr '\n' ' ' < /tmp/x
+````
