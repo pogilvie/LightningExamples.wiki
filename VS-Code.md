@@ -12,3 +12,5 @@ In later version of vscode searching for terminal.integrated in setting takes yo
         "**/*.cls-meta.xml" :true
  }
 ````
+
+How to disable intelligence
