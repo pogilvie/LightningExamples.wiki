@@ -1,3 +1,7 @@
+#### Create a new window
+command-shift-N
+
+
 #### Enable the meta key for the integrated terminal on macos
 ````
 "terminal.integrated.macOptionIsMeta": true
