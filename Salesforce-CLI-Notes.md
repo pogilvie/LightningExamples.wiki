@@ -56,3 +56,15 @@ AppSwitcher.appMenu
 }
 
 ````
+
+fs.writeSync(fd, `${r.Id},${r.Subject},${r.SuppliedEmail},${deltacdate},${deltaModStamp}\n`,'utf8');
+
+No overload matches this call.
+  Overload 1 of 2, '(fd: number, buffer: BinaryData, offset?: number, length?: number, position?: number): number', gave the following error.
+    Argument of type '"Id, Supplied Email, delta (msec)\n"' is not assignable to parameter of type 'BinaryData'.
+  Overload 2 of 2, '(fd: number, string: any, position?: number, encoding?: string): number', gave the following error.
+    Argument of type '"utf8"' is not assignable to parameter of type 'number'.
+
+node_modules/@types/node/fs.d.ts
+// function writeSync(fd: number, string: any, position?: number | null, encoding?: string | null): number;
+function writeSync(fd: number, string: any, encoding: string);
