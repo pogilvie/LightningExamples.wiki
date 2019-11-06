@@ -57,6 +57,8 @@ AppSwitcher.appMenu
 
 ````
 
+### CLI plugin typescript wrangling
+
 fs.writeSync(fd, `${r.Id},${r.Subject},${r.SuppliedEmail},${deltacdate},${deltaModStamp}\n`,'utf8');
 
 No overload matches this call.
